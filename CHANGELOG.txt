@@ -1,2 +1,2 @@
-1.1.9:
-- added WoW Forever support (1.60.1)
+1.1.10:
+- updated for 12.1.7
