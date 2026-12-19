@@ -1,2 +1,2 @@
-1.1.10:
-- updated for 12.1.7
+1.1.11:
+- added an icon for the addon list

@@ -3,5 +3,6 @@
 ## Notes: Fixes the cursor delta when holding right or left mouse button.
 ## Author: Marris
 ## Version: @project-version@
+## IconTexture: Interface\AddOns\CursorDeltaFix\Media\icon
 
 CursorDeltaFix.lua
